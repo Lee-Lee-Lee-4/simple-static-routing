@@ -27,3 +27,9 @@ Using the Serial DTE connector, connect router0 to router1 using Serial0/0/0 to 
 <h1>Step 4: ADD LABELS FOR EASIER UNDERSTANDING</h1>
 
 <img width="978" height="695" alt="image" src="https://github.com/user-attachments/assets/f10ccbaa-3239-4d33-bbdb-71359f02c962" />
+
+<h1>Step 5: CONFIGURE THE IP FOR EACH PCs</h1>
+
+<img width="1086" height="763" alt="image" src="https://github.com/user-attachments/assets/48b25a91-7b8b-476a-8cc1-2951ec3855a3" />
+
+and continue with the rest of the PCs
